@@ -48,6 +48,9 @@ export default function Header() {
           <p className="cursor-pointer text-base hover:text-purple-700">Արժեթղթեր</p>
           <p className="cursor-pointer text-base hover:text-purple-700">EvocaSALARY</p>
         </div>
+      <div className="ml-10 bg-purple-700 text-white p-3 rounded-full">
+        <button>EvocaOnline</button>
+      </div>
       </div>
     </header>
   )
