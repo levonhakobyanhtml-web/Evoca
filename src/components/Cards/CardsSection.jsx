@@ -12,7 +12,7 @@ export default function CardsSection() {
           առաքման տարբերակը: <b className="text-purple-700" >Evocabank</b>-ը մշտապես<br />
           հոգում է քո հարմարավետության մասին:</p>
          <button  className="absolute mt-[450px]  text-white p-[20px] font-bold w-[200px] hover:bg-purple-800 rounded-full bg-purple-700 ml-[900px]">Մանրամասն</button>
-
+            
       </div>
     </>
   )
