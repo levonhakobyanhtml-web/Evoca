@@ -20,12 +20,12 @@ export default function AppPromo() {
   />
     <input
     type="radio"
-    className=" absolute mt-[200px] ml-[-500px] w-[50px] h-[50px] px-4 bg-white border border-black rounded-lg outline-none focus:border-purple-700"
+    className="accent-[purple] absolute mt-[200px] ml-[-500px] w-[50px] h-[50px] px-4 bg-white border border-black rounded-lg outline-none focus:border-purple-700"
   />
   <p className="ml-[450px] mt-[110px] font-bold text-l">Զսպանակաձև</p>
     <input
     type="radio"
-    className="mt-[-50px] ml-[700px] w-[50px] h-[50px] px-4 bg-white border border-black rounded-lg outline-none focus:border-purple-700"
+    className="accent-[purple] mt-[-50px] ml-[700px] w-[50px] h-[50px] px-4  bg-white border border-black rounded-lg outline-none focus:border-purple-700"
   />
   <p className="ml-[800px] mt-[-50px] font-bold text-l">Անուիտետ</p>
 </div>
