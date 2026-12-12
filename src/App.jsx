@@ -13,9 +13,9 @@ export default function App() {
       <Hero />
       <QuickActions />
       <CardsSection />
-      <LoansSection />
       <AppPromo />
       <CurrencySection />
+      <LoansSection />
       <Footer />
     </div>
   )
