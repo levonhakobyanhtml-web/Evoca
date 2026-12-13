@@ -6,6 +6,7 @@ import LoansSection from "./components/Loans/LoansSection"
 import CurrencySection from "./components/currency/CurrencySection"
 import AppPromo from "./components/Promo/AppPromo"
 import Footer from "./components/footer/Footer"
+import News from "./components/LastNews/LastNews"
 export default function App() {
   return (
     <div>
@@ -16,6 +17,7 @@ export default function App() {
       <AppPromo />
       <CurrencySection />
       <LoansSection />
+      <News />
       <Footer />
     </div>
   )
