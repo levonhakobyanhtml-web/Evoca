@@ -1,4 +1,5 @@
-import { MapPin, HelpCircle, Globe, Search, AlignRight } from "lucide-react"
+import { Link } from "react-router-dom";
+import { MapPin, HelpCircle, Globe, Search, AlignRight } from "lucide-react";
 
 export default function Header() {
   return (
@@ -8,8 +9,10 @@ export default function Header() {
           <p className="text-purple-700 text-sm font-medium cursor-pointer">Անհատ</p>
           <p className="font-medium text-sm cursor-pointer">Բիզնես</p>
           <p className="font-medium text-sm cursor-pointer">Ակնթարթային վճարումներ</p>
-          <p className="font-medium text-sm cursor-pointer">Մեր մասին</p>
           <p className="font-medium text-sm cursor-pointer">Նորություններ</p>
+          <Link to="/about" className="font-medium text-sm cursor-pointer hover:text-purple-700">
+            Մեր մասին
+          </Link>
           <p className="font-medium text-sm cursor-pointer">Բլոգ</p>
           <p className="font-medium text-sm cursor-pointer">Կարիերա</p>
         </div>
@@ -32,13 +35,14 @@ export default function Header() {
         </div>
       </div>
 
-      
       <div className="flex items-center gap-8 mt-6 ml-7">
-        <img
-          className="w-60 h-auto object-contain"
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBPRKEaKNxOGwSoG1hf6GxblNua6QZdrQxfhF3OAGA_w&s=10"
-          alt="Evoca logo"
-        />
+        <Link to="/">
+          <img
+            className="w-60 h-auto object-contain cursor-pointer"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBPRKEaKNxOGwSoG1hf6GxblNua6QZdrQxfhF3OAGA_w&s=10"
+            alt="Evoca logo"
+          />
+        </Link>
         <div className="flex items-center gap-6 text-sm font-semibold text-slate-800">
           <p className="cursor-pointer text-base hover:text-purple-700">Քարտեր</p>
           <p className="cursor-pointer text-base hover:text-purple-700">Վարկեր</p>
@@ -48,10 +52,10 @@ export default function Header() {
           <p className="cursor-pointer text-base hover:text-purple-700">Արժեթղթեր</p>
           <p className="cursor-pointer text-base hover:text-purple-700">EvocaSALARY</p>
         </div>
-      <div className="ml-10 bg-purple-700 text-white p-3 rounded-full">
-        <button>EvocaOnline</button>
-      </div>
+        <div className="ml-10 bg-purple-700 text-white p-3 rounded-full">
+          <button>EvocaOnline</button>
+        </div>
       </div>
     </header>
-  )
+  );
 }
